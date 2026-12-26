@@ -1,0 +1,6 @@
+{
+  "name": "Medical Clinic Management System",
+  "description": "A simple role-based Medical Clinic Management System frontend built with React, JavaScript, React Router, Axios, React Icons, and plain CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
